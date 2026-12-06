@@ -1,0 +1,222 @@
+{
+  "id": "Ep01AIWorkflow",
+  "slug": "ep01-ai-workflow",
+  "title": "AI 文档工作流提效 12 倍",
+  "seriesLabel": "AI BRIEF · 效率实测",
+  "issueNo": "ISSUE 01",
+  "accent": "cobalt",
+  "fps": 60,
+  "transitionSec": 0.28,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationSec": 3.4,
+      "badge": "AI 提效工作流 · 2026 实测",
+      "headline": "把每天 **2 小时** 整理\n压缩到 **10 分钟**",
+      "subline": "不是换一个更贵的聊天框，而是把重复输入变成一条自动触发的本地工作流。",
+      "statPill": {
+        "value": "12×",
+        "label": "实测单次调研整理提速倍数（30 篇长文样本）"
+      },
+      "subtitles": [
+        "每天花两小时整理资料，其实 **90% 都在重复搬运**。",
+        "用对这条工作流，**10 分钟**就能出结构化结论。"
+      ]
+    },
+    {
+      "id": "compare",
+      "type": "compare",
+      "durationSec": 5.2,
+      "kicker": "01 · PARADIGM SHIFT",
+      "title": "为什么多数人用 AI 还是慢？",
+      "before": {
+        "tag": "旧习惯",
+        "label": "人肉复制 + 反复追问",
+        "metric": "120 min / 天",
+        "items": [
+          "逐篇打开网页、复制正文、手动清洗格式",
+          "每次都要重新写一遍提示词和输出模板",
+          "聊完散落在历史记录里，下周根本找不到"
+        ]
+      },
+      "after": {
+        "tag": "新流程",
+        "label": "规则固化 + 批量直出",
+        "metric": "10 min / 天",
+        "items": [
+          "丢进链接或文件夹，自动抓取并提炼结构",
+          "用本地 Skill 锁死口径、格式与校对清单",
+          "直接写入本地 Markdown / JSON，随时复用"
+        ]
+      },
+      "verdict": "核心差距不在模型智商，而在是否沉淀了可复用工作流",
+      "subtitles": [
+        "传统用法是把 AI 当聊天框，每次都在 **重复喂上下文**。",
+        "真正提效的做法，是把规范写进 **固定工作流** 批量直出。"
+      ]
+    },
+    {
+      "id": "showcase",
+      "type": "showcase",
+      "durationSec": 5.8,
+      "kicker": "02 · LIVE WORKBENCH",
+      "title": "一条指令自动完成抓取、归类与摘要",
+      "caption": "提示：将 media.kind 改为 image 或 video 即可无缝替换为你的真实录屏",
+      "media": {
+        "kind": "mockup",
+        "windowTitle": "Agent Studio — daily-brief.workflow",
+        "badge": "AUTO RUN",
+        "prompt": "/brief 汇总今日 12 篇 AI 工具更新并输出对比表",
+        "steps": [
+          {
+            "label": "批量抓取正文",
+            "detail": "12/12 来源去噪完成",
+            "status": "done"
+          },
+          {
+            "label": "提炼关键指标",
+            "detail": "对齐价格、速度与场景",
+            "status": "done"
+          },
+          {
+            "label": "生成卡片数据",
+            "detail": "写入 episode.json",
+            "status": "active"
+          }
+        ],
+        "outputTitle": "今日 AI 简报 · 结构化草稿已就绪",
+        "outputLines": [
+          "★ 高亮：本地 Agent Skill 自动触发，零人工排版",
+          "01 · 新版上下文缓存让批量文档成本再降 68%",
+          "02 · 一键生成 9:16 短视频脚本与动态图表数据"
+        ]
+      },
+      "zoom": {
+        "x": 0.5,
+        "y": 0.72,
+        "scale": 1.15,
+        "startSec": 1.3
+      },
+      "callout": {
+        "label": "直接产出结构化数据",
+        "sublabel": "无需复制粘贴，直接驱动后续文档与视频渲染",
+        "targetX": 0.5,
+        "targetY": 0.69,
+        "boxWidth": 0.78,
+        "boxHeight": 0.13,
+        "appearSec": 1.75
+      },
+      "subtitles": [
+        "只要敲一条命令，Agent 会自动完成 **抓取、清洗和归类**。",
+        "注意这里：它不是吐一段聊天文字，而是直接输出 **结构化数据**。"
+      ]
+    },
+    {
+      "id": "metrics",
+      "type": "metric-chart",
+      "durationSec": 4.8,
+      "kicker": "03 · BENCHMARK",
+      "title": "实测单期资料处理耗时对比",
+      "subtitle": "样本：整理 15 篇英文发布日志并产出中文要点卡片",
+      "unit": "min",
+      "deltaBadge": "耗时缩短 91%",
+      "baselineLabel": "越短越高效 ↓",
+      "bars": [
+        {
+          "label": "纯人工阅读",
+          "value": 120,
+          "note": "含翻译与排版"
+        },
+        {
+          "label": "单次对话 AI",
+          "value": 42,
+          "note": "反复复制粘贴"
+        },
+        {
+          "label": "Skill 工作流",
+          "value": 10,
+          "displayValue": "10min",
+          "highlight": true,
+          "note": "一键自动成稿"
+        }
+      ],
+      "footnote": "数据来自同一批 15 篇技术博客端到端整理实测均值",
+      "subtitles": [
+        "同样处理 15 篇发布日志，人工要 **120 分钟**。",
+        "普通聊天 AI 缩到 42 分钟，而固化工作流只要 **10 分钟**。"
+      ]
+    },
+    {
+      "id": "workflow",
+      "type": "workflow",
+      "durationSec": 5.2,
+      "kicker": "04 · 3-STEP BLUEPRINT",
+      "title": "今天就能照抄的 3 步搭建法",
+      "subtitle": "一次配置，后续每一期只需替换输入素材",
+      "steps": [
+        {
+          "stepNo": "01",
+          "title": "把固定规范写进 Rules",
+          "detail": "明确格式、安全区、字数上限与禁用项，AI 永远不再跑偏。",
+          "badge": "GEMINI.md"
+        },
+        {
+          "stepNo": "02",
+          "title": "用 JSON 彻底分离内容与模板",
+          "detail": "组件写好就不动，每期只换数据文件，零重复写代码。",
+          "badge": "episode.json"
+        },
+        {
+          "stepNo": "03",
+          "title": "把出片步骤封装成 Skill",
+          "detail": "下次直接丢新闻链接，自动生成数据、校验并渲染成品。",
+          "badge": "SKILL.md"
+        }
+      ],
+      "subtitles": [
+        "搭建其实就三步：先用 **Rules** 定死规矩，再用 **JSON** 驱动画面。",
+        "最后封装成 **Skill**，以后丢素材就能全自动出片。"
+      ]
+    },
+    {
+      "id": "quote",
+      "type": "quote",
+      "durationSec": 3.6,
+      "eyebrow": "KEY TAKEAWAY",
+      "highlightTag": "核心心法",
+      "quote": "不要每次都从零教 AI 做事，要把你的好品味变成可复用的 **系统资产**。",
+      "attribution": "AI BRIEF · 效率工程备忘录",
+      "subtitles": [
+        "记住这句话：别每次从零教 AI，把流程沉淀成 **系统资产**。"
+      ]
+    },
+    {
+      "id": "summary",
+      "type": "summary",
+      "durationSec": 4.8,
+      "kicker": "05 · ACTION CHECKLIST",
+      "title": "3 个要点立刻收藏备用",
+      "points": [
+        {
+          "title": "停止聊天式搬运",
+          "detail": "高频重复任务全部改成“输入素材 → 自动输出结构化文件”。"
+        },
+        {
+          "title": "内容与表现彻底解耦",
+          "detail": "一套 60fps 模板反复复用，只迭代每期 JSON 内容质量。"
+        },
+        {
+          "title": "先跑通一条最小链路",
+          "detail": "从每天最耗时的 1 件小事切入，立刻感受到 10 倍级复利。"
+        }
+      ],
+      "ctaTitle": "点赞收藏，下期拆解更多 AI 提效模板",
+      "ctaSubtitle": "评论区留言你最想自动化的日常任务",
+      "subtitles": [
+        "总结三句话：停掉搬运、**数据驱动**、先跑通最小链路。",
+        "点赞收藏，评论区告诉我你最想自动化的工作流。"
+      ]
+    }
+  ]
+}
